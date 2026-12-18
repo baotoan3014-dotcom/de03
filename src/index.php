@@ -17,7 +17,7 @@ $users = $pdo->query('SELECT id, name FROM user ORDER BY id DESC')->fetchAll();
   <title>Users - de03</title>
 </head>
 <body>
-  <h1>Danh sách user</h1>
+  <h1>Danh sách user-ca 2</h1>
   <form method="post">
     <input type="text" name="name" placeholder="Nhập tên..." required>
     <button type="submit">Thêm</button>
